@@ -9,5 +9,16 @@
     "parent": null,
     "aliases": "telegram телеграм бот",
     "pin": false
+  },
+  {
+    "title": "Импорт из расширения",
+    "slug": "imported",
+    "desc": "Ссылки, сохранённые расширением браузера.",
+    "count": 0,
+    "icon": "▤",
+    "tone": "mint",
+    "parent": null,
+    "aliases": "импорт из расширения",
+    "pin": false
   }
 ]
