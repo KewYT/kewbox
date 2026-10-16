@@ -64,5 +64,15 @@
     ],
     "status": "",
     "added": 1792086891952
+  },
+  {
+    "id": "4353a28e-99c4-4361-bbff-0f505552cec9",
+    "title": "1",
+    "url": "http://example.com/page#top",
+    "desc": "Новый ресурс в твоей коллекции.",
+    "cat": "langs",
+    "tags": [],
+    "status": "",
+    "added": 1792186856765
   }
 ]
