@@ -1,0 +1,792 @@
+[
+  {
+    "id": "langs-learncpp",
+    "title": "LearnCpp.com",
+    "desc": "Бесплатный гид по C++ от основ до семантики.",
+    "tags": [
+      "langs"
+    ],
+    "tone": "lavender",
+    "url": "https://www.learncpp.com"
+  },
+  {
+    "id": "langs-googlecth",
+    "title": "Google C++ Class",
+    "desc": "Введение в C++ от Google, лекции и упражнения.",
+    "tags": [
+      "langs"
+    ],
+    "tone": "lavender",
+    "url": "https://developers.google.com/edu/c++/"
+  },
+  {
+    "id": "langs-sololearn",
+    "title": "Sololearn",
+    "desc": "Короткие курсы по многим языкам в браузере.",
+    "tags": [
+      "langs"
+    ],
+    "tone": "lavender",
+    "url": "https://www.sololearn.com"
+  },
+  {
+    "id": "langs-leetcode",
+    "title": "LeetCode",
+    "desc": "Алгоритмические задачи и собеседования.",
+    "tags": [
+      "langs"
+    ],
+    "tone": "lavender",
+    "url": "https://leetcode.com"
+  },
+  {
+    "id": "langs-codewars",
+    "title": "Codewars",
+    "desc": "Ката и совместные вызовы по языкам.",
+    "tags": [
+      "langs"
+    ],
+    "tone": "lavender",
+    "url": "https://www.codewars.com"
+  },
+  {
+    "id": "langs-exercism",
+    "title": "Exercism",
+    "desc": "Менторство и упражнения на 60+ языках.",
+    "tags": [
+      "langs"
+    ],
+    "tone": "lavender",
+    "url": "https://exercism.org"
+  },
+  {
+    "id": "langs-hackerrank",
+    "title": "HackerRank",
+    "desc": "Проктика и сертификация по языкам.",
+    "tags": [
+      "langs"
+    ],
+    "tone": "lavender",
+    "url": "https://www.hackerrank.com"
+  },
+  {
+    "id": "langs-replit-lang",
+    "title": "Replit",
+    "desc": "IDE в браузере для 50+ языков.",
+    "tags": [
+      "langs"
+    ],
+    "tone": "lavender",
+    "url": "https://replit.com"
+  },
+  {
+    "id": "notes-logseq",
+    "title": "Logseq",
+    "desc": "Outliner-заметки с поддержкой графов.",
+    "tags": [
+      "notes"
+    ],
+    "tone": "lavender",
+    "url": "https://logseq.com"
+  },
+  {
+    "id": "notes-tana",
+    "title": "Tana",
+    "desc": "Supertags и структурлированные заметки.",
+    "tags": [
+      "notes"
+    ],
+    "tone": "lavender",
+    "url": "https://tana.inc"
+  },
+  {
+    "id": "notes-scrintal",
+    "title": "Scrintal",
+    "desc": "Визуальные карточки и доски.",
+    "tags": [
+      "notes"
+    ],
+    "tone": "lavender",
+    "url": "https://scrintal.com"
+  },
+  {
+    "id": "notes-roam",
+    "title": "Roam Research",
+    "desc": "Бидирекциональные заметки, классика PKM.",
+    "tags": [
+      "notes"
+    ],
+    "tone": "lavender",
+    "url": "https://roamresearch.com"
+  },
+  {
+    "id": "memes-9gag",
+    "title": "9GAG",
+    "desc": "Мемы, гифки и видео.",
+    "tags": [
+      "memes"
+    ],
+    "tone": "lavender",
+    "url": "https://9gag.com"
+  },
+  {
+    "id": "memes-ifunny",
+    "title": "iFunny",
+    "desc": "Мемы с сообществом.",
+    "tags": [
+      "memes"
+    ],
+    "tone": "lavender",
+    "url": "https://ifunny.co"
+  },
+  {
+    "id": "memes-fj",
+    "title": "FunnyJunk",
+    "desc": "Классика мемов.",
+    "tags": [
+      "memes"
+    ],
+    "tone": "lavender",
+    "url": "https://funnyjunk.com"
+  },
+  {
+    "id": "memes-imgflip",
+    "title": "ImgFlip",
+    "desc": "Генератор мемов и коллаж.",
+    "tags": [
+      "memes"
+    ],
+    "tone": "lavender",
+    "url": "https://imgflip.com"
+  },
+  {
+    "id": "memes-supermeme",
+    "title": "Supermeme.ai",
+    "desc": "AI-генератор мемов по тексту.",
+    "tags": [
+      "memes"
+    ],
+    "tone": "lavender",
+    "url": "https://www.supermeme.ai"
+  },
+  {
+    "id": "memes-canva-meme",
+    "title": "Canva AI Meme",
+    "desc": "Мемы в Canva с AI-подсказками.",
+    "tags": [
+      "memes"
+    ],
+    "tone": "lavender",
+    "url": "https://www.canva.com/create/memes/"
+  },
+  {
+    "id": "memes-memesmix",
+    "title": "memesmix.net",
+    "desc": "Русские мемы и пародии.",
+    "tags": [
+      "memes"
+    ],
+    "tone": "lavender",
+    "url": "https://memesmix.net"
+  },
+  {
+    "id": "memes-mrmem",
+    "title": "mr-mem.ru",
+    "desc": "Мемы на русском.",
+    "tags": [
+      "memes"
+    ],
+    "tone": "lavender",
+    "url": "https://mr-mem.ru"
+  },
+  {
+    "id": "memes-imeme",
+    "title": "i-meme.ru",
+    "desc": "Подборки мемов и шуток.",
+    "tags": [
+      "memes"
+    ],
+    "tone": "lavender",
+    "url": "https://i-meme.ru"
+  },
+  {
+    "id": "boards-miro",
+    "title": "Miro",
+    "desc": "Онлайн-доски для командной работы.",
+    "tags": [
+      "boards"
+    ],
+    "tone": "lavender",
+    "url": "https://miro.com"
+  },
+  {
+    "id": "boards-figjam",
+    "title": "FigJam",
+    "desc": "Доски от Figma для совместного скетча.",
+    "tags": [
+      "boards"
+    ],
+    "tone": "lavender",
+    "url": "https://www.figma.com/figjam/"
+  },
+  {
+    "id": "boards-mural",
+    "title": "Mural",
+    "desc": "Визуальное сотрудничество.",
+    "tags": [
+      "boards"
+    ],
+    "tone": "lavender",
+    "url": "https://mural.co"
+  },
+  {
+    "id": "boards-ms-whiteboard",
+    "title": "Microsoft Whiteboard",
+    "desc": "Бесплатная доска от Microsoft.",
+    "tags": [
+      "boards"
+    ],
+    "tone": "lavender",
+    "url": "https://www.microsoft.com/microsoft-whiteboard/"
+  },
+  {
+    "id": "boards-lucidspark",
+    "title": "Lucidspark",
+    "desc": "Виртуальные доски и майндмапы.",
+    "tags": [
+      "boards"
+    ],
+    "tone": "lavender",
+    "url": "https://lucidspark.com"
+  },
+  {
+    "id": "boards-excalidraw",
+    "title": "Excalidraw",
+    "desc": "Минималистичные ргкие доски.",
+    "tags": [
+      "boards"
+    ],
+    "tone": "lavender",
+    "url": "https://excalidraw.com"
+  },
+  {
+    "id": "boards-drawio",
+    "title": "draw.io",
+    "desc": "Бесплатный редактор диаграмм.",
+    "tags": [
+      "boards"
+    ],
+    "tone": "lavender",
+    "url": "https://app.diagrams.net"
+  },
+  {
+    "id": "boards-pruffme",
+    "title": "Pruffme",
+    "desc": "Русские онлайн-доски и вебинары.",
+    "tags": [
+      "boards"
+    ],
+    "tone": "lavender",
+    "url": "https://pruffme.com"
+  },
+  {
+    "id": "boards-unidraw",
+    "title": "Unidraw",
+    "desc": "Простая доска для обучения.",
+    "tags": [
+      "boards"
+    ],
+    "tone": "lavender",
+    "url": "https://unidraw.com"
+  },
+  {
+    "id": "boards-mts-link",
+    "title": "МТС Линк Доски",
+    "desc": "Российские доски от МТС.",
+    "tags": [
+      "boards"
+    ],
+    "tone": "lavender",
+    "url": "https://link.mts.ru/boards/"
+  },
+  {
+    "id": "boards-esboard",
+    "title": "Эсборд",
+    "desc": "Онлайн-доски на русском.",
+    "tags": [
+      "boards"
+    ],
+    "tone": "lavender",
+    "url": "https://esboard.ru"
+  },
+  {
+    "id": "boards-holst",
+    "title": "Holst",
+    "desc": "Совместные доски и мапы.",
+    "tags": [
+      "boards"
+    ],
+    "tone": "lavender",
+    "url": "https://holst.app"
+  },
+  {
+    "id": "boards-myboards",
+    "title": "MyBoards",
+    "desc": "Доски и флоу для команд.",
+    "tags": [
+      "boards"
+    ],
+    "tone": "lavender",
+    "url": "https://myboards.app"
+  },
+  {
+    "id": "design-unsplash",
+    "title": "Unsplash",
+    "desc": "Бесплатные фото в высоком качестве.",
+    "tags": [
+      "design"
+    ],
+    "tone": "lavender",
+    "url": "https://unsplash.com"
+  },
+  {
+    "id": "design-pexels",
+    "title": "Pexels",
+    "desc": "Стоковые фото и видео.",
+    "tags": [
+      "design"
+    ],
+    "tone": "lavender",
+    "url": "https://www.pexels.com"
+  },
+  {
+    "id": "design-pixabay",
+    "title": "Pixabay",
+    "desc": "Фото, векторы и видео бесплатно.",
+    "tags": [
+      "design"
+    ],
+    "tone": "lavender",
+    "url": "https://pixabay.com"
+  },
+  {
+    "id": "design-undraw",
+    "title": "unDraw",
+    "desc": "Открытые SVG-иллюстрации.",
+    "tags": [
+      "design"
+    ],
+    "tone": "lavender",
+    "url": "https://undraw.co/illustrations"
+  },
+  {
+    "id": "design-blush",
+    "title": "Blush",
+    "desc": "Коллекции иллюстраций и паттернов.",
+    "tags": [
+      "design"
+    ],
+    "tone": "lavender",
+    "url": "https://blush.design"
+  },
+  {
+    "id": "design-google-fonts",
+    "title": "Google Fonts",
+    "desc": "Бесплатные шрифты для веба.",
+    "tags": [
+      "design"
+    ],
+    "tone": "lavender",
+    "url": "https://fonts.google.com"
+  },
+  {
+    "id": "design-figma",
+    "title": "Figma",
+    "desc": "Коллаборативный интерфейс дизайн.",
+    "tags": [
+      "design"
+    ],
+    "tone": "lavender",
+    "url": "https://figma.com"
+  },
+  {
+    "id": "design-canva",
+    "title": "Canva",
+    "desc": "Графический редактор онлайн.",
+    "tags": [
+      "design"
+    ],
+    "tone": "lavender",
+    "url": "https://canva.com"
+  },
+  {
+    "id": "design-behance",
+    "title": "Behance",
+    "desc": "Портфолио дизайнеров.",
+    "tags": [
+      "design"
+    ],
+    "tone": "lavender",
+    "url": "https://www.behance.net"
+  },
+  {
+    "id": "design-dribbble",
+    "title": "Dribbble",
+    "desc": "Вдохновение и работы дизайнеров.",
+    "tags": [
+      "design"
+    ],
+    "tone": "lavender",
+    "url": "https://dribbble.com"
+  },
+  {
+    "id": "prod-todoist",
+    "title": "Todoist",
+    "desc": "Таск-менеджер с проектами.",
+    "tags": [
+      "productivity"
+    ],
+    "tone": "lavender",
+    "url": "https://todoist.com"
+  },
+  {
+    "id": "prod-things3",
+    "title": "Things 3",
+    "desc": "Таск-менеджер для macOS и iOS.",
+    "tags": [
+      "productivity"
+    ],
+    "tone": "lavender",
+    "url": "https://culturedcode.com/things/"
+  },
+  {
+    "id": "prod-anydo",
+    "title": "Any.do",
+    "desc": "Простые задачи и календарь.",
+    "tags": [
+      "productivity"
+    ],
+    "tone": "lavender",
+    "url": "https://www.any.do"
+  },
+  {
+    "id": "prod-gkeep",
+    "title": "Google Keep",
+    "desc": "Быстрые заметки от Google.",
+    "tags": [
+      "productivity"
+    ],
+    "tone": "lavender",
+    "url": "https://keep.google.com"
+  },
+  {
+    "id": "prod-weeek",
+    "title": "WEEEK",
+    "desc": "Планирование задач на русском.",
+    "tags": [
+      "productivity"
+    ],
+    "tone": "lavender",
+    "url": "https://weeek.net"
+  },
+  {
+    "id": "prod-toggl",
+    "title": "Toggl",
+    "desc": "Тайм-трекер для фрилансеров.",
+    "tags": [
+      "productivity"
+    ],
+    "tone": "lavender",
+    "url": "https://toggl.com"
+  },
+  {
+    "id": "prod-clockify",
+    "title": "Clockify",
+    "desc": "Бесплатный тайм-трекер.",
+    "tags": [
+      "productivity"
+    ],
+    "tone": "lavender",
+    "url": "https://clockify.me"
+  },
+  {
+    "id": "prod-myhours",
+    "title": "My Hours",
+    "desc": "Учёт рабочего времени.",
+    "tags": [
+      "productivity"
+    ],
+    "tone": "lavender",
+    "url": "https://myhours.com"
+  },
+  {
+    "id": "prod-focusmate",
+    "title": "Focusmate",
+    "desc": "Совместный фокус с партнёром.",
+    "tags": [
+      "productivity"
+    ],
+    "tone": "lavender",
+    "url": "https://focusmate.com"
+  },
+  {
+    "id": "web-fcc",
+    "title": "freeCodeCamp",
+    "desc": "Бесплатная программа по веб-разработке.",
+    "tags": [
+      "web"
+    ],
+    "tone": "lavender",
+    "url": "https://www.freecodecamp.org"
+  },
+  {
+    "id": "web-odin",
+    "title": "The Odin Project",
+    "desc": "Полный курс по fullstack.",
+    "tags": [
+      "web"
+    ],
+    "tone": "lavender",
+    "url": "https://www.theodinproject.com"
+  },
+  {
+    "id": "web-codecademy",
+    "title": "Codecademy",
+    "desc": "Интерактивные курсы по языкам.",
+    "tags": [
+      "web"
+    ],
+    "tone": "lavender",
+    "url": "https://www.codecademy.com"
+  },
+  {
+    "id": "web-roadmap",
+    "title": "Roadmap.sh",
+    "desc": "Дорожные карты по развитию.",
+    "tags": [
+      "web"
+    ],
+    "tone": "lavender",
+    "url": "https://roadmap.sh"
+  },
+  {
+    "id": "web-devdocs",
+    "title": "DevDocs.io",
+    "desc": "Вся документация в одном месте.",
+    "tags": [
+      "web"
+    ],
+    "tone": "lavender",
+    "url": "https://devdocs.io"
+  },
+  {
+    "id": "web-frontend-mentor",
+    "title": "Frontend Mentor",
+    "desc": "Практика вёрстки по макетам.",
+    "tags": [
+      "web"
+    ],
+    "tone": "lavender",
+    "url": "https://www.frontendmentor.io"
+  },
+  {
+    "id": "web-omatsuri",
+    "title": "Omatsuri.app",
+    "desc": "Набор полезных инструментов.",
+    "tags": [
+      "web"
+    ],
+    "tone": "lavender",
+    "url": "https://omatsuri.app"
+  },
+  {
+    "id": "web-codepen",
+    "title": "CodePen",
+    "desc": "Online плеер кода.",
+    "tags": [
+      "web"
+    ],
+    "tone": "lavender",
+    "url": "https://codepen.io"
+  },
+  {
+    "id": "web-replit",
+    "title": "Replit",
+    "desc": "IDE в браузере для веб-проектов.",
+    "tags": [
+      "web"
+    ],
+    "tone": "lavender",
+    "url": "https://replit.com"
+  },
+  {
+    "id": "awesome-sindresorhus",
+    "title": "sindresorhus/awesome",
+    "desc": "Мета-подборка awesome-списков.",
+    "tags": [
+      "awesome"
+    ],
+    "tone": "lavender",
+    "url": "https://github.com/sindresorhus/awesome"
+  },
+  {
+    "id": "awesome-python",
+    "title": "awesome-python",
+    "desc": "Лучшие библиотеки и фреймворки Python.",
+    "tags": [
+      "awesome"
+    ],
+    "tone": "lavender",
+    "url": "https://github.com/vinta/awesome-python"
+  },
+  {
+    "id": "awesome-go",
+    "title": "awesome-go",
+    "desc": "Гид по Go с разделами.",
+    "tags": [
+      "awesome"
+    ],
+    "tone": "lavender",
+    "url": "https://github.com/avelino/awesome-go"
+  },
+  {
+    "id": "awesome-selfhosted",
+    "title": "awesome-selfhosted",
+    "desc": "Свои сервисы на любой вкус.",
+    "tags": [
+      "awesome"
+    ],
+    "tone": "lavender",
+    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+  },
+  {
+    "id": "awesome-obsidian-list",
+    "title": "awesome-obsidian",
+    "desc": "Куратор ресурсов по Obsidian.",
+    "tags": [
+      "awesome"
+    ],
+    "tone": "lavender",
+    "url": "https://github.com/kmaaslag/awesome-obsidian"
+  },
+  {
+    "id": "self-hedgedoc",
+    "title": "HedgeDoc",
+    "desc": "Совместные маркдаун-заметки.",
+    "tags": [
+      "selfhost"
+    ],
+    "tone": "lavender",
+    "url": "https://hedgedoc.org"
+  },
+  {
+    "id": "self-flatnotes",
+    "title": "FlatNotes",
+    "desc": "Минималистичные заметки на файлах.",
+    "tags": [
+      "selfhost"
+    ],
+    "tone": "lavender",
+    "url": "https://github.com/Dubrzr/flatnotes"
+  },
+  {
+    "id": "self-karakeep",
+    "title": "KaraKeep",
+    "desc": "Закладки и веб-вырезки вручную.",
+    "tags": [
+      "selfhost"
+    ],
+    "tone": "lavender",
+    "url": "https://karakeep.app"
+  },
+  {
+    "id": "self-standardnotes",
+    "title": "StandardNotes",
+    "desc": "E2EE заметки с плагинами.",
+    "tags": [
+      "selfhost"
+    ],
+    "tone": "lavender",
+    "url": "https://standardnotes.com"
+  },
+  {
+    "id": "self-trilium",
+    "title": "Trilium",
+    "desc": "Иерархические заметки.",
+    "tags": [
+      "selfhost"
+    ],
+    "tone": "lavender",
+    "url": "https://github.com/zadam/trilium"
+  },
+  {
+    "id": "self-awesome",
+    "title": "awesome-selfhosted",
+    "desc": "Гид по самохостингу.",
+    "tags": [
+      "selfhost"
+    ],
+    "tone": "lavender",
+    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+  },
+  {
+    "id": "misc-khan",
+    "title": "Khan Academy",
+    "desc": "Бесплатные курсы от школы до экономики.",
+    "tags": [
+      "misc"
+    ],
+    "tone": "lavender",
+    "url": "https://www.khanacademy.org"
+  },
+  {
+    "id": "misc-academic",
+    "title": "Academic Earth",
+    "desc": "Курсы лучших университетов.",
+    "tags": [
+      "misc"
+    ],
+    "tone": "lavender",
+    "url": "https://academicearth.org"
+  },
+  {
+    "id": "misc-ggarage",
+    "title": "Google Garage Courses",
+    "desc": "Бесплатные курсы от Google по диджиталу.",
+    "tags": [
+      "misc"
+    ],
+    "tone": "lavender",
+    "url": "https://learndigital.withgoogle.com"
+  },
+  {
+    "id": "misc-glavred",
+    "title": "Главред",
+    "desc": "Сервис улучшения русского текста.",
+    "tags": [
+      "misc"
+    ],
+    "tone": "lavender",
+    "url": "https://glvrd.ru"
+  },
+  {
+    "id": "misc-orfogrammka",
+    "title": "Орфограммка",
+    "desc": "Проверка орфографии и стилписание.",
+    "tags": [
+      "misc"
+    ],
+    "tone": "lavender",
+    "url": "https://orfogrammka.ru"
+  },
+  {
+    "id": "misc-antiplagiat",
+    "title": "Antiplagiat",
+    "desc": "Проверка текстов на уникальность.",
+    "tags": [
+      "misc"
+    ],
+    "tone": "lavender",
+    "url": "https://antiplagiat.ru"
+  }
+]

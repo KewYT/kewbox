@@ -1,0 +1,20 @@
+[
+  {
+    "id": "kew",
+    "name": "Kew",
+    "description": "Владелец коллекции",
+    "color": "lavender"
+  },
+  {
+    "id": "work",
+    "name": "Work",
+    "description": "Рабочие материалы",
+    "color": "mint"
+  },
+  {
+    "id": "study",
+    "name": "Study",
+    "description": "Учёба и книги",
+    "color": "peach"
+  }
+]

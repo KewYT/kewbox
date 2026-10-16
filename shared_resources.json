@@ -1,0 +1,68 @@
+[
+  {
+    "id": "b5d10b37-2786-4d11-b2dd-76f03587c3a5",
+    "title": "Learn C++ – Skill up with our free tutorials",
+    "url": "https://www.learncpp.com/",
+    "desc": "самый популярный сайт по изучению c++",
+    "cat": "cpp",
+    "tags": [
+      "c++",
+      "langs",
+      "бесплатно"
+    ],
+    "status": "",
+    "added": 1792086228088
+  },
+  {
+    "id": "14069609-597b-44a5-be51-e17f3c8d1625",
+    "title": "Введение | C++ Education | Google for Developers",
+    "url": "https://developers.google.com/edu/c++/",
+    "desc": "Разнообразные учебные материалы, предоставленные Google.",
+    "cat": "cpp",
+    "tags": [
+      "c++",
+      "langs",
+      "бесплатно"
+    ],
+    "status": "",
+    "added": 1792086327222
+  },
+  {
+    "id": "5c594b25-3782-44b8-886c-17915a233103",
+    "title": "leetcode",
+    "url": "https://leetcode.com/",
+    "desc": "популярный ресурс по практике алгоритмов",
+    "cat": "algo-pract",
+    "tags": [
+      "langs",
+      "бесплатно"
+    ],
+    "status": "",
+    "added": 1792086417808
+  },
+  {
+    "id": "b236dcff-7bd0-4870-9a29-973be67f29ba",
+    "title": "Codewars",
+    "url": "https://www.codewars.com/",
+    "desc": "Сайт для практики программирования для всех уровней подготовки на более чем 55 языках программирования!",
+    "cat": "algo-pract",
+    "tags": [
+      "c++",
+      "бесплатно"
+    ],
+    "status": "",
+    "added": 1792086605887
+  },
+  {
+    "id": "e84262da-9621-43ef-9bc9-03007d4041e2",
+    "title": "HackerRank - Online Coding Tests",
+    "url": "https://www.hackerrank.com/",
+    "desc": "HackerRank — платформа для практики программирования и найма разработчиков с сообществом 30+ млн человек.",
+    "cat": "algo-pract",
+    "tags": [
+      "бесплатно/платно"
+    ],
+    "status": "",
+    "added": 1792086891952
+  }
+]

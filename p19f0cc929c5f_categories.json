@@ -1,0 +1,112 @@
+[
+  {
+    "title": "Доски",
+    "desc": "Онлайн-доски, схемы, командная работа.",
+    "count": 13,
+    "icon": "▥",
+    "tone": "gold",
+    "slug": "boards",
+    "parent": null,
+    "aliases": "доски miro схемы"
+  },
+  {
+    "title": "Дизайн",
+    "desc": "Стоки, иконки, шрифты, инструменты дизайнера.",
+    "count": 9,
+    "icon": "✦",
+    "tone": "powder",
+    "slug": "design",
+    "parent": null,
+    "aliases": "дизайн графика стоки шрифты"
+  },
+  {
+    "title": "Продуктивность",
+    "desc": "Задачи, таймеры, фокус-сессии и учёт времени.",
+    "count": 9,
+    "icon": "⏱",
+    "tone": "mint",
+    "slug": "productivity",
+    "parent": null,
+    "aliases": "продуктивность задачи таймер"
+  },
+  {
+    "title": "Веб-разработка",
+    "desc": "Обучение, документация, плеер кода и песочницы.",
+    "count": 9,
+    "icon": "◇",
+    "tone": "lavender",
+    "slug": "web",
+    "parent": null,
+    "aliases": "веб фронтенд html css js"
+  },
+  {
+    "title": "Awesome-списки",
+    "desc": "Кураторы лучших репозиториев на GitHub.",
+    "count": 5,
+    "icon": "★",
+    "tone": "peach",
+    "slug": "awesome",
+    "parent": null,
+    "aliases": "awesome github списки"
+  },
+  {
+    "title": "Самохостинг и приватность",
+    "desc": "Свои сервисы на своём железе, заметки и шифрование.",
+    "count": 7,
+    "icon": "◈",
+    "tone": "green",
+    "slug": "selfhost",
+    "parent": null,
+    "aliases": "самохостинг приватность hedgedoc"
+  },
+  {
+    "title": "Разное",
+    "desc": "Образование, редактура, антиплагиат и прочее.",
+    "count": 6,
+    "icon": "ϟ",
+    "tone": "gold",
+    "slug": "misc",
+    "parent": null,
+    "aliases": "разное образование редактура"
+  },
+  {
+    "title": "AI",
+    "desc": "Нейросети, генераторы, ассистенты, полезные сервисы.",
+    "count": 24,
+    "icon": "♧",
+    "tone": "peach",
+    "slug": "ai",
+    "parent": null,
+    "aliases": "ии искуссвенный интеллект нейросети"
+  },
+  {
+    "title": "Video",
+    "desc": "Монтаж, эффекты, музыка, превьра, YouTube и т.д.",
+    "count": 18,
+    "icon": "▣",
+    "tone": "powder",
+    "slug": "video",
+    "parent": null,
+    "aliases": "видео монтаж"
+  },
+  {
+    "title": "Study",
+    "desc": "Курсы, обучение, лекции, полезные сайты.",
+    "count": 21,
+    "icon": "▤",
+    "tone": "green",
+    "slug": "study",
+    "parent": null,
+    "aliases": "учёба учеба курсы"
+  },
+  {
+    "title": "Tools",
+    "desc": "Программы, расширения, сайты, сервисы, API.",
+    "count": 32,
+    "icon": "⚒",
+    "tone": "gold",
+    "slug": "tools",
+    "parent": null,
+    "aliases": "инструменты сервисы"
+  }
+]
