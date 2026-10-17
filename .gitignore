@@ -2,3 +2,6 @@
 kewbox.db*
 _backup-*/
 _autobackup-*/
+*.orphan
+*.broken-*
+_userbackup/
