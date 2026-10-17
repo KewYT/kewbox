@@ -87,5 +87,17 @@
     "status": "",
     "added": 1792265249906,
     "updated": 1792265271923
+  },
+  {
+    "id": "81f9157c-5ecc-48c4-8c19-a0af8cad76fd",
+    "title": "Obsidian",
+    "url": "https://obsidian.md/",
+    "desc": "бесплатное приложение для заметок",
+    "cat": "notes",
+    "tags": [
+      "бесплатно"
+    ],
+    "status": "",
+    "added": 1792265453477
   }
 ]
