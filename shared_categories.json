@@ -141,5 +141,16 @@
     "parent": "langs",
     "aliases": "ide",
     "pin": false
+  },
+  {
+    "title": "видео и монтаж",
+    "slug": "video-i-montazh",
+    "desc": "полезное для монтажа",
+    "count": 0,
+    "icon": "🎬",
+    "tone": "lavender",
+    "parent": null,
+    "aliases": "видео и монтаж",
+    "pin": true
   }
 ]
