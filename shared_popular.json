@@ -464,7 +464,7 @@
     "title": "freeCodeCamp",
     "desc": "Бесплатная программа по веб-разработке.",
     "tags": [
-      "web"
+      "langs"
     ],
     "tone": "lavender",
     "url": "https://www.freecodecamp.org"
@@ -474,7 +474,7 @@
     "title": "The Odin Project",
     "desc": "Полный курс по fullstack.",
     "tags": [
-      "web"
+      "langs"
     ],
     "tone": "lavender",
     "url": "https://www.theodinproject.com"
@@ -484,7 +484,7 @@
     "title": "Codecademy",
     "desc": "Интерактивные курсы по языкам.",
     "tags": [
-      "web"
+      "langs"
     ],
     "tone": "lavender",
     "url": "https://www.codecademy.com"
@@ -494,7 +494,7 @@
     "title": "Roadmap.sh",
     "desc": "Дорожные карты по развитию.",
     "tags": [
-      "web"
+      "langs"
     ],
     "tone": "lavender",
     "url": "https://roadmap.sh"
@@ -504,7 +504,7 @@
     "title": "DevDocs.io",
     "desc": "Вся документация в одном месте.",
     "tags": [
-      "web"
+      "langs"
     ],
     "tone": "lavender",
     "url": "https://devdocs.io"
@@ -514,7 +514,7 @@
     "title": "Frontend Mentor",
     "desc": "Практика вёрстки по макетам.",
     "tags": [
-      "web"
+      "langs"
     ],
     "tone": "lavender",
     "url": "https://www.frontendmentor.io"
@@ -524,7 +524,7 @@
     "title": "Omatsuri.app",
     "desc": "Набор полезных инструментов.",
     "tags": [
-      "web"
+      "langs"
     ],
     "tone": "lavender",
     "url": "https://omatsuri.app"
@@ -534,7 +534,7 @@
     "title": "CodePen",
     "desc": "Online плеер кода.",
     "tags": [
-      "web"
+      "langs"
     ],
     "tone": "lavender",
     "url": "https://codepen.io"
@@ -544,7 +544,7 @@
     "title": "Replit",
     "desc": "IDE в браузере для веб-проектов.",
     "tags": [
-      "web"
+      "langs"
     ],
     "tone": "lavender",
     "url": "https://replit.com"
