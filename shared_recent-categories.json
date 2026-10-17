@@ -1,4 +1,8 @@
 [
+  "langs",
+  "cpp",
+  "video",
+  "ai",
   "misc",
   "selfhost",
   "awesome",
@@ -6,10 +10,8 @@
   "design",
   "memes",
   "notes",
-  "langs",
   "boards",
   "vpn",
   "ide",
-  "algo-pract",
-  "cpp"
+  "algo-pract"
 ]

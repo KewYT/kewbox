@@ -110,34 +110,15 @@
     "aliases": "ии искуссвенный интеллект нейросети"
   },
   {
-    "title": "Video",
+    "title": "Видео и монтаж",
     "desc": "Монтаж, эффекты, музыка, превьра, YouTube и т.д.",
     "count": 18,
     "icon": "▣",
     "tone": "powder",
     "slug": "video",
     "parent": null,
-    "aliases": "видео монтаж"
-  },
-  {
-    "title": "Study",
-    "desc": "Курсы, обучение, лекции, полезные сайты.",
-    "count": 21,
-    "icon": "▤",
-    "tone": "green",
-    "slug": "study",
-    "parent": null,
-    "aliases": "учёба учеба курсы"
-  },
-  {
-    "title": "Tools",
-    "desc": "Программы, расширения, сайты, сервисы, API.",
-    "count": 32,
-    "icon": "⚒",
-    "tone": "gold",
-    "slug": "tools",
-    "parent": null,
-    "aliases": "инструменты сервисы"
+    "aliases": "видео и монтаж видео монтаж",
+    "pin": true
   },
   {
     "title": "с++",
