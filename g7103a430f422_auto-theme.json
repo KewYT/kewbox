@@ -1,8 +1,8 @@
 {
-  "on": true,
+  "on": false,
   "minutes": 1,
   "color": true,
   "design": true,
   "mode": false,
-  "nextAt": 1792266020736
+  "nextAt": 0
 }
