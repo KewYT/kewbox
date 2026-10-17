@@ -10,16 +10,6 @@
     "url": "https://www.sololearn.com"
   },
   {
-    "id": "notes-awesome-obsidian",
-    "title": "awesome-obsidian",
-    "desc": "Куратор ресурсов по Obsidian на GitHub.",
-    "tags": [
-      "notes"
-    ],
-    "tone": "lavender",
-    "url": "https://github.com/kmaaslag/awesome-obsidian"
-  },
-  {
     "id": "notes-logseq",
     "title": "Logseq",
     "desc": "Outliner-заметки с поддержкой графов.",
