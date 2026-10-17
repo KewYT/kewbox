@@ -517,7 +517,8 @@
       "langs"
     ],
     "tone": "lavender",
-    "url": "https://www.frontendmentor.io"
+    "url": "https://www.frontendmentor.io/",
+    "status": ""
   },
   {
     "id": "web-omatsuri",
@@ -538,16 +539,6 @@
     ],
     "tone": "lavender",
     "url": "https://codepen.io"
-  },
-  {
-    "id": "web-replit",
-    "title": "Replit",
-    "desc": "IDE в браузере для веб-проектов.",
-    "tags": [
-      "langs"
-    ],
-    "tone": "lavender",
-    "url": "https://replit.com"
   },
   {
     "id": "awesome-sindresorhus",
