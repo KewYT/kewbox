@@ -64,5 +64,28 @@
     ],
     "status": "",
     "added": 1792086891952
+  },
+  {
+    "id": "949f2fd4-e2ba-4c9c-be72-122f54b1effb",
+    "title": "Exercism",
+    "url": "https://exercism.org/",
+    "desc": "Менторство и упражнения на 60+ языках.",
+    "cat": "algo-pract",
+    "tags": [
+      "бесплатно"
+    ],
+    "status": "",
+    "added": 1792265220576
+  },
+  {
+    "id": "1dc4ddff-62c1-435f-a9a3-07069ea1b8df",
+    "title": "replit",
+    "url": "https://replit.com/",
+    "desc": "AI IDE в браузере для 50+ языков.",
+    "cat": "ide",
+    "tags": [],
+    "status": "",
+    "added": 1792265249906,
+    "updated": 1792265271923
   }
 ]

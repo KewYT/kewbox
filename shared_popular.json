@@ -10,26 +10,6 @@
     "url": "https://www.sololearn.com"
   },
   {
-    "id": "langs-exercism",
-    "title": "Exercism",
-    "desc": "Менторство и упражнения на 60+ языках.",
-    "tags": [
-      "langs"
-    ],
-    "tone": "lavender",
-    "url": "https://exercism.org"
-  },
-  {
-    "id": "langs-replit-lang",
-    "title": "Replit",
-    "desc": "IDE в браузере для 50+ языков.",
-    "tags": [
-      "langs"
-    ],
-    "tone": "lavender",
-    "url": "https://replit.com"
-  },
-  {
     "id": "notes-awesome-obsidian",
     "title": "awesome-obsidian",
     "desc": "Куратор ресурсов по Obsidian на GitHub.",
