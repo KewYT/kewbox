@@ -1,41 +1,5 @@
 [
   {
-    "id": "7b12aa5e-3ec8-4a08-8112-649ab147d4c8",
-    "title": "aroundtheworldin575songs.com",
-    "url": "https://aroundtheworldin575songs.com/1",
-    "desc": "название описание",
-    "cat": "telegram",
-    "tags": [
-      "из telegram"
-    ],
-    "status": "",
-    "added": 1792184347481
-  },
-  {
-    "id": "63520e95-5a9a-4115-8b24-7cffa11d3b5f",
-    "title": "aroundtheworldin5752songs.com",
-    "url": "https://aroundtheworldin5752songs.com/1",
-    "desc": "название описание",
-    "cat": "telegram",
-    "tags": [
-      "тег"
-    ],
-    "status": "",
-    "added": 1792184370634
-  },
-  {
-    "id": "e5d7d25e-6086-49c1-9867-05820060c108",
-    "title": "booking.com/index.html?aid=1970012&label=ruxl-edge-ntp-topsites-curate-ana",
-    "url": "https://www.booking.com/index.html?aid=1970012&label=ruxl-edge-ntp-topsites-curate-ana",
-    "desc": "",
-    "cat": "imported",
-    "tags": [
-      "из расширения"
-    ],
-    "status": "",
-    "added": 1792187476701
-  },
-  {
     "id": "cb0e3c7c-d469-4893-9a10-9deea4a82072",
     "title": "Моушн-графика с Claude — VIZAVI",
     "url": "https://vizavi.academy/lesson-motion/",
