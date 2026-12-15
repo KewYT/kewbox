@@ -48,6 +48,9 @@ findstr /x /c:"_autobackup-*/" ".gitignore" >nul 2>nul || >> ".gitignore" echo _
 git rm -r --cached --ignore-unmatch -q kewbox.db kewbox.db-wal kewbox.db-shm >nul 2>nul
 
 set "HAS="
+set "BRANCH=main"
+for /f "delims=" %%A in ('git ls-remote --heads origin data 2^>nul') do set "BRANCH=data"
+if /i not "%BRANCH%"=="main" set "HAS=1"
 for /f "delims=" %%A in ('git ls-remote --heads origin main 2^>nul') do set "HAS=1"
 
 if defined HAS goto :existing
@@ -76,10 +79,10 @@ if errorlevel 2 (
     pause
     exit /b 1
 )
-git fetch origin main
+git fetch origin %BRANCH%
 if errorlevel 1 goto :failed
-git checkout -f -B main origin/main
-git branch --set-upstream-to=origin/main main >nul 2>nul
+git checkout -f -B %BRANCH% origin/%BRANCH%
+git branch --set-upstream-to=origin/%BRANCH% %BRANCH% >nul 2>nul
 echo.
 echo DONE. Data downloaded from GitHub. Restart Kewbox.
 pause

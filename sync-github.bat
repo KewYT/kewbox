@@ -14,7 +14,9 @@ echo Syncing Kewbox data with GitHub...
 git rm -r --cached --ignore-unmatch -q kewbox.db kewbox.db-wal kewbox.db-shm >nul 2>nul
 git add -A
 git -c user.name=Kewbox -c user.email=kewbox@localhost commit -m "Kewbox sync" >nul 2>nul
-git pull --rebase --autostash origin main
+for /f "delims=" %%B in ('git rev-parse --abbrev-ref HEAD') do set "BRANCH=%%B"
+if not defined BRANCH set "BRANCH=main"
+git pull --rebase --autostash origin %BRANCH%
 if errorlevel 1 (
     git rebase --abort >nul 2>nul
     echo.
