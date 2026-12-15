@@ -1,7 +1,9 @@
-*.tmp
-kewbox.db*
-_backup-*/
-_autobackup-*/
-*.orphan
-*.broken-*
-_userbackup/
+node_modules/
+cache/
+*.log
+backups/
+_old/
+bak*/
+.env
+kewbox.pid
+kewbox.err.log

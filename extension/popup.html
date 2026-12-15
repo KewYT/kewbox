@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kewbox</title>
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body class="popup">
+  <header><span class="logo">◈</span><b>Kewbox</b><a href="#" id="openSettings" class="link">Настройки</a></header>
+
+  <form id="form" hidden>
+    <label>Название<input id="title" maxlength="120" autocomplete="off"></label>
+    <div class="url" id="url"></div>
+    <label>Теги <small>через запятую</small><input id="tags" autocomplete="off" placeholder="например: ai, дизайн"></label>
+    <label id="profileLbl" hidden>Профиль<select id="profile"></select></label>
+    <button type="submit" id="save" class="primary">Сохранить</button>
+  </form>
+
+  <div id="setup" hidden>
+    <p>Чтобы сохранять ссылки, подключите расширение к серверу Kewbox.</p>
+    <button type="button" id="setupBtn" class="primary">Открыть настройки</button>
+  </div>
+
+  <div id="msg" class="msg" role="status" aria-live="polite"></div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

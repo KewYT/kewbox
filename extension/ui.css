@@ -1,0 +1,30 @@
+:root{--bg:#f4f1ea;--card:#fff;--ink:#1d1d1b;--muted:#6b6a64;--line:#d9d4c7;--accent:#3d6b55;--err:#b03022;--ok:#2f6b4a}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1d1b;--card:#262724;--ink:#eceae2;--muted:#9a988f;--line:#3a3b37;--accent:#7fb89b;--err:#ef8070;--ok:#8fd0ad}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+body.popup{width:340px;padding:12px 14px 14px}
+header{display:flex;align-items:center;gap:6px;margin-bottom:10px}
+header .link{margin-left:auto;font-size:12px}
+.logo{color:var(--accent);font-size:18px}
+a,.link{color:var(--accent)}
+label{display:block;margin:0 0 10px;font-size:12px;color:var(--muted)}
+label small{opacity:.8}
+input,select{display:block;width:100%;margin-top:4px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit}
+input:focus,select:focus{outline:2px solid var(--accent);outline-offset:0}
+.url{margin:-4px 0 10px;font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+button.primary{width:100%;padding:9px;border:0;border-radius:8px;background:var(--accent);color:#fff;font:inherit;font-weight:600;cursor:pointer}
+@media (prefers-color-scheme:dark){button.primary{color:#10130f}}
+button.primary:disabled{opacity:.6;cursor:default}
+.msg{min-height:18px;margin-top:10px;font-size:13px;color:var(--muted)}
+.msg.err{color:var(--err)}.msg.ok{color:var(--ok)}
+body.options{padding:32px 16px}
+body.options main{max-width:520px;margin:0 auto}
+body.options h1{font-size:20px;margin:0 0 16px}
+.steps{padding-left:20px;color:var(--muted);font-size:13px}
+.row{display:flex;gap:10px}
+.hint{margin-top:24px;font-size:12px;color:var(--muted)}
+.help{display:block;margin-top:4px;font-size:12px;line-height:1.4}
+code{padding:1px 5px;border-radius:4px;background:var(--card);border:1px solid var(--line);font-size:12px;word-break:break-all}
+body.options main{max-width:600px}
+body.options h2{font-size:15px;margin:24px 0 8px}
+body.options ul.steps{padding-left:20px}

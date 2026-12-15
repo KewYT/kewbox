@@ -1,0 +1,25 @@
+{
+  "name": "Kewbox.gramm — личная коллекция",
+  "short_name": "Kewbox",
+  "description": "Личная коллекция ресурсов, задач и заметок",
+  "lang": "ru",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "id": "/",
+  "display": "standalone",
+  "display_override": ["standalone"],
+  "orientation": "any",
+  "background_color": "#101512",
+  "theme_color": "#f4f1e9",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Задачи", "short_name": "Задачи", "url": "/?view=tasks", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Поиск", "short_name": "Поиск", "url": "/?view=search", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Статистика", "short_name": "Статистика", "url": "/?view=stats", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

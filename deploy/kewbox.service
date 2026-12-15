@@ -1,0 +1,34 @@
+# systemd-служба Kewbox: запуск при старте сервера и перезапуск при падении.
+# Установка: sudo cp deploy/kewbox.service /etc/systemd/system/ && sudo systemctl daemon-reload && sudo systemctl enable --now kewbox
+
+[Unit]
+Description=Kewbox
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=kewbox
+Group=kewbox
+WorkingDirectory=/opt/kewbox
+# Настройки — в /opt/kewbox/.env (см. deploy/VPS.md). systemd читает его сам.
+EnvironmentFile=/opt/kewbox/.env
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/node server.js
+Restart=on-failure
+RestartSec=3
+
+# Ограничения: процесс видит систему только на чтение и пишет лишь в свои папки.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+ReadWritePaths=/opt/kewbox/data /opt/kewbox/cache /var/backups/kewbox
+
+[Install]
+WantedBy=multi-user.target

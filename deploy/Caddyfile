@@ -1,0 +1,29 @@
+# Caddy сам получает и продлевает HTTPS-сертификат Let's Encrypt.
+# Замените kewbox.example.com на свой домен (его A-запись должна указывать на IP сервера).
+# Файл кладётся в /etc/caddy/Caddyfile, после правки: sudo systemctl reload caddy
+
+kewbox.example.com {
+	encode zstd gzip
+
+	# Kewbox слушает только 127.0.0.1:3000 — снаружи до него можно достучаться лишь через Caddy.
+	# Caddy сам добавляет X-Forwarded-For и X-Forwarded-Proto; сервер доверяет им только с 127.0.0.1.
+	reverse_proxy 127.0.0.1:3000
+
+	header {
+		# Браузер запомнит, что сайт только по HTTPS (Kewbox тоже ставит этот заголовок при KEWBOX_SECURE=1).
+		Strict-Transport-Security "max-age=31536000"
+		-Server
+	}
+
+	log {
+		output file /var/log/caddy/kewbox.log {
+			roll_size 10MiB
+			roll_keep 5
+		}
+	}
+}
+
+# Адрес с www — перенаправить на основной.
+www.kewbox.example.com {
+	redir https://kewbox.example.com{uri} permanent
+}
